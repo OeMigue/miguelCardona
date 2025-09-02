@@ -1,0 +1,33 @@
+.div-principal-tres {
+    position:relative;
+    flex-wrap: wrap;
+    border: 1px solid black;
+    border-radius: 10px;
+    width: 250px;
+    height: 300px;
+}
+
+.div-secundario-tres {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    background-color: #EFD894;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    height: 180px;
+    padding-top: 100px;
+    border-bottom: 1px solid black;
+}
+
+.div-terciario-tres {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    height: 118px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    padding-top: 30px;
+
+}
